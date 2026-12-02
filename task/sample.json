@@ -1,0 +1,23 @@
+{
+  "capacity": {
+    "b": 1,
+    "a": 1
+  },
+  "orders": [
+    {
+      "compatible": [
+        "a",
+        "b"
+      ],
+      "id": "flexible",
+      "units": 1
+    },
+    {
+      "compatible": [
+        "a"
+      ],
+      "id": "fixed",
+      "units": 1
+    }
+  ]
+}
